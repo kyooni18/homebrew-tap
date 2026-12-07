@@ -1,28 +1,28 @@
 class Yeet < Formula
   desc "Native multiplatform agent CLI/TUI with a built-in Remote web UI"
   homepage "https://github.com/kyooni18/Yeet"
-  version "0.2.3"
+  version "0.2.4"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/kyooni18/Yeet/releases/download/v0.2.3/yeet-0.2.3-aarch64-apple-darwin.tar.gz"
-      sha256 "4783cd20a9e1517a47b38239bfc6349d0c9e084042354098bcbe6572b70b6ecf"
+      url "https://github.com/kyooni18/Yeet/releases/download/v0.2.4/yeet-0.2.4-aarch64-apple-darwin.tar.gz"
+      sha256 "58da33a2baae7198ae1b35c30c62e3db96fc8ca3dd24808467f96505108762a6"
     end
     on_intel do
-      url "https://github.com/kyooni18/Yeet/releases/download/v0.2.3/yeet-0.2.3-x86_64-apple-darwin.tar.gz"
-      sha256 "5cc62f9b8694d676e36eb73149220f2c681ac918a9501bd710330eb06ba1d1f8"
+      url "https://github.com/kyooni18/Yeet/releases/download/v0.2.4/yeet-0.2.4-x86_64-apple-darwin.tar.gz"
+      sha256 "512a66accf36b2c0480b14180df965226c31ebfe7061798f6555501876d83a5e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kyooni18/Yeet/releases/download/v0.2.3/yeet-0.2.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "47586c0df6af74616045d9e6e1c9b699f4e1b05d838d490d958c309e3bf5b7a2"
+      url "https://github.com/kyooni18/Yeet/releases/download/v0.2.4/yeet-0.2.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "43a903cc68585db0a6895575335327f95ecaa119883bce10339dbc1171c684a9"
     end
     on_intel do
-      url "https://github.com/kyooni18/Yeet/releases/download/v0.2.3/yeet-0.2.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9626129e8382607244c983d7f41b3407c034fef7429631c6b73d7e919d94faf2"
+      url "https://github.com/kyooni18/Yeet/releases/download/v0.2.4/yeet-0.2.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3479014784841cb473eb85715b25f596c72bc9a75ac883d19e64362985c4b5ad"
     end
   end
 
